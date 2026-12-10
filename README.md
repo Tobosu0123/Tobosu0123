@@ -2,8 +2,10 @@
 
 GitHub 个人主页。这里汇总我的项目与活动。
 
-## 统计
+## 项目
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Tobosu0123&show_icons=true&theme=transparent)
+- [Tobosu0123](https://github.com/Tobosu0123/Tobosu0123)：个人主页仓库
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tobosu0123&layout=compact&theme=transparent)
+## 联系
+
+- GitHub：[@Tobosu0123](https://github.com/Tobosu0123)
